@@ -1,5 +1,8 @@
 function buildPublicAssetPath(folder, filename) {
-  return `/${folder}/${encodeURIComponent(filename)}`;
+  const baseUrl = import.meta.env.BASE_URL || "/";
+  const normalizedBaseUrl = baseUrl.endsWith("/") ? baseUrl : `${baseUrl}/`;
+
+  return `${normalizedBaseUrl}${folder}/${encodeURIComponent(filename)}`;
 }
 
 export function getBackgroundAssetPath(filename) {
