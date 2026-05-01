@@ -1,0 +1,71 @@
+@media (max-width: 480px) {
+  .portfolio__content {
+    padding-bottom: 188px;
+  }
+
+  .portfolio__stage {
+    min-height: calc(100vh - 188px);
+    min-height: calc(100svh - 188px);
+  }
+
+  .portfolio-menu__wheel {
+    height: 100%;
+  }
+
+  .portfolio-menu__node {
+    width: 118px;
+  }
+
+  .portfolio-menu__node-image {
+    width: 108px;
+    height: 108px;
+  }
+
+  .portfolio-menu__node-label {
+    font-size: 10px;
+    letter-spacing: 0.9em;
+  }
+
+  .portfolio-menu__hub {
+    width: 104px;
+    height: 104px;
+  }
+
+  .portfolio-menu__hub--open {
+    bottom: 0;
+  }
+}
+
+@media (min-width: 600px) {
+  .portfolio__app {
+    width: 100vw;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  .portfolio__content {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding-inline: clamp(24px, 4vw, 64px);
+    padding-bottom: 232px;
+  }
+
+  .portfolio__stage {
+    min-height: calc(100vh - 232px);
+    min-height: calc(100svh - 232px);
+  }
+
+  .portfolio-menu {
+    height: min(25svh, 260px);
+  }
+
+  .portfolio-menu__hub {
+    width: 116px;
+    height: 116px;
+  }
+
+  .portfolio-menu__node-label {
+    font-size: clamp(11px, 0.85vw, 14px);
+    letter-spacing: 0.9em;
+  }
+}
